@@ -91,13 +91,14 @@ Struktur tabel `rating`:
 
 lib/
 ├── database/
-│ └── db_helper.dart
+│   └── db_helper.dart
 ├── pages/
-│ ├── home_page.dart
-│ ├── add_page.dart
-│ ├── edit_page.dart
-│ └── detail_page.dart
+│   ├── home_page.dart
+│   ├── add_page.dart
+│   ├── edit_page.dart
+│   └── detail_page.dart
 └── main.dart
+
 
 ---
 
@@ -118,3 +119,4 @@ Nama: Yusuf Geusan Mukhlas
 Framework: Flutter
 Tahun: 2026
 ```
+
